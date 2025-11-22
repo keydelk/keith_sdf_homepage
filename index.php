@@ -41,7 +41,35 @@
 	  <li><a href="/blog/">Check out my Blog</a></li>
 	  <li>Slowly adding some <a href="/recipes/">recipes</a></li>
           <li>Play <a href="/games/">browser games</a></li>
+	  <li>Check out <a href="https://9p.sdf.org/who/keydelk/index.html">
+	      my Plan9 site</a>
+	    <ul>
+	      <li>Plan9 is an operating system from the early 1990s. Originally
+		by Bell Labs, the operating system became open source in 2000 after
+		Bell Labs shut down. Source:
+		<a href="https://en.wikipedia.org/wiki/Plan_9_from_Bell_Labs">Wikipedia</a>
+	      </li>
+	      <li>There have been a couple forks of the operating system, the most
+		active is <a href="https://9front.org/">9front</a>
+	      </li>
+	      <li>SDF runs a Plan9 bootcamp a few times a year. The next one starts
+		<time datetime="2025-09-22">September 22nd</time>. Register at
+		<a href="https://sdf.org/plan9">https://sdf.org/plan9</a>
+	      </li>
+	    </ul>
+	  </li>
 	</ul>
+
+	<figure>
+	  <img src="https://analognowhere.com/img/wiki_puffy.png" alt="A surrealist cartoon image of a pufferfish, called FISH or Puffy">
+	  <figcaption>
+	    My <a href="https://en.wikipedia.org/wiki/Favicon">favicon</a> is the character
+	    <a href="https://analognowhere.com/wiki/fish/">FISH</a>, aka Puffy, from PMJV's
+	    <a href="https://analognowhere.com">Analog Nowhere</a>. I find his work to be
+	    particularly meaningful and strangely comforting in these times.
+	  </figcaption>
+	</figure>
+	
 
 	<h2>
 	  <i class="fa-solid fa-universal-access" aria-hidden="true"></i>

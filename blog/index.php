@@ -31,10 +31,19 @@
         <!-- ADD BLOG ENTRIES HERE! -->
         <ul>
 	  <li>
-	    <a href="2025-04-23-our-elderly-cats.php">4/23/2025 Our Elderly Cats</a>
+	    <a href="/blog/2025-11-22-quines.php">11/22/2025 Quines</a>
 	  </li>
 	  <li>
-	    <a href="2025-04-18-back-from-a-long-hiatus.php">4/18/2025 Back From a Long Hiatus</a>
+	    <a href="/blog/2025-10-29-bootstrap.php">10/29/2025 Bootstrap Experiment</a>
+	  </li>
+          <li>
+            <a href="/blog/2025-09-14-hailstones.php">9/14/2025 Hailstone Musings</a>
+          </li>
+	  <li>
+	    <a href="/blog/2025-04-23-our-elderly-cats.php">4/23/2025 Our Elderly Cats</a>
+	  </li>
+	  <li>
+	    <a href="/blog/2025-04-18-back-from-a-long-hiatus.php">4/18/2025 Back From a Long Hiatus</a>
 	  </li>
 	  <li>
 	    <a href="/blog/2025-01-31-standing-up.php">1/31/2025 Standing Up For Others</a>
