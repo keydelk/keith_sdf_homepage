@@ -1,1 +1,5 @@
+Options +Includes +ExecCGI
+AddHandler cgi-script .cgi
+AddType text/html .shtml
+AddOutputFilter INCLUDES .shtml
 ErrorDocument 404 /404.html

@@ -91,7 +91,7 @@
 	  and does not accept any pictures or attachments. Personal communications should
 	  be sent to my personal email.
 	</p>
-	<p>🐘 Follow me on <a rel="me" href="https://fosstodon.org/@keydelk">Mastodon</a>
+	<p>&#x1F9A3; Follow me on <a rel="me" href="https://fosstodon.org/@keydelk">Mastodon</a>
 	<p class="notice">
 	  <strong>Want to learn how to make a website like this?</strong>
 	  <br> Check out the free web book

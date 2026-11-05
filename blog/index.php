@@ -31,6 +31,21 @@
         <!-- ADD BLOG ENTRIES HERE! -->
         <ul>
 	  <li>
+	    <a href="/blog/2026-10-23-php-vulnerability.shtml">10/23/2026 PHP Vulnerability</a>
+	  </li>
+	  <li>
+	    <a href="/blog/2026-10-15-netbsd.php">10/15/2026 NetBSD</a>
+	  </li>
+            <li>
+                <a href="/blog/2026-07-12-changes.php">07/12/2026 Changes</a>
+            </li>
+	  <li>
+	    <a href="/blog/2025-12-4-rebooting-teralon.php">12/4/2025 Rebooting Teralon</a>
+	  </li>
+	  <li>
+	    <a href="/blog/cassia/index.php">12/1/2025 Cute Page Template</a>
+	  </li>
+	  <li>
 	    <a href="/blog/2025-11-22-quines.php">11/22/2025 Quines</a>
 	  </li>
 	  <li>

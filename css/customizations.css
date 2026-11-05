@@ -19,8 +19,8 @@
   --accent: #0d47a1;
   --accent-hover: #1266e2;
   --accent-text: var(--bg);
-  --code: #1bd82b;
-  --preformatted: #444;
+  --code: #29a329;
+  --preformatted: #248f24;
   --marked: #ffdd33;
   --disabled: #c6cbd1;
 }
@@ -102,6 +102,7 @@ header {
 /* Reduce Padding in Footer */
 footer p {
     margin: 0.5rem;
+}
 
 /* Nav Menu styling */
 .navbar {
@@ -111,4 +112,13 @@ footer p {
   padding: 1rem 1.5rem;
 }
 
+/* Make cited text italic */
+cite {
+    all: unset;
+    font-style: italic;
+}
 
+/* Make code display as a block */
+code {
+    display: block;
+}
