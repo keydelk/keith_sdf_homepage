@@ -30,6 +30,11 @@
         <p>Entries (Most Recent at Top)</p>
         <!-- ADD BLOG ENTRIES HERE! -->
         <ul>
+            <li>
+                <a href="/blog/2026-11-26-happy-thanksgiving.php">
+                    11/26/2026 Happy Thanksgiving
+                </a>
+            </li>
 	  <li>
 	    <a href="/blog/2026-10-23-php-vulnerability.shtml">10/23/2026 PHP Vulnerability</a>
 	  </li>

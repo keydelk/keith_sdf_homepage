@@ -1,0 +1,20 @@
+{
+  "name": "sdf",
+  "version": "1.0.0",
+  "description": "This is the HTML, CSS, and Javascript for my SDF homepage.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@prettier/plugin-php": "0.24.0",
+    "prettier": "3.8.0"
+  },
+  "prettier": {
+    "plugins": ["@prettier/plugin-php"]
+  }
+}

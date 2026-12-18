@@ -52,9 +52,25 @@
 	      <li>There have been a couple forks of the operating system, the most
 		active is <a href="https://9front.org/">9front</a>
 	      </li>
-	      <li>SDF runs a Plan9 bootcamp a few times a year. The next one starts
-		<time datetime="2025-09-22">September 22nd</time>. Register at
-		<a href="https://sdf.org/plan9">https://sdf.org/plan9</a>
+	    </ul>
+	  </li>
+	  <li>Visit my
+	    <a href="https://en.wikipedia.org/wiki/Gopher_(protocol)">Gopher Hole</a>
+	    <ul>
+	      <li>URL: <code>gopher://sdf.org/1/users/keydelk</code></li>
+	      <li>You will need a
+		<a href="https://en.wikipedia.org/wiki/Category:Gopher_clients">
+		  Gopher Client</a> to access it.
+	      </li>
+	      <li>I prefer the <a href="https://lynx.invisible-island.net">Lynx</a>
+		text based web browser. On Debian-based Linux distros this can be
+		installed with <code>sudo apt-get install lynx</code>
+	      </li>
+	      <li>On Windows or Mac, try <a href="https://gophie.org">Gophie</a></li>
+	      <li>
+		There is also the browser-based
+		<a href="https://gopher.floodgap.com/gopher/">Floodgap Public Gopher
+		  Proxy</a>. This is probably the easiest to get started.
 	      </li>
 	    </ul>
 	  </li>
