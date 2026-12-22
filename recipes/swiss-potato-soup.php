@@ -1,33 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-US">
+    <?php
+    $title = "Old Fashioned Swiss Potato Sausage Soup";
+    $date_updated = date("Y-m-d", getlastmod());
+    include "christmas-header.php";
+    ?>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Add Title -->
-  <title>Old Fashioned Swiss Potato Sausage Soup</title>
-  <meta name="author" content="Keith Keydel">
-  <meta name="description" content="Old-fashioned Swiss Potato Sausage Soup
-recipe from Jennie Latzer Kaesar.">
-  <link rel="stylesheet" href="../css/simple.css">
-  <link rel="stylesheet" href="../css/customizations.css">
-  <link rel="stylesheet" href="/fa/css/all.min.css">
-  <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
-  <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-  <link rel="shortcut icon" href="/favicon/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
-  <meta name="apple-mobile-web-app-title" content="Keith's SDF">
-  <link rel="manifest" href="/favicon/site.webmanifest">
-</head>
-
-<body>
-  <header>
-    <?php include "../nav.php" ?>
-
-    <!-- Include Title in H1-->
-    <h1>Old Fashioned Swiss Potato Sausage Soup</h1>
-  </header>
-  <main id="main">
+    <a href="#ingredients">Jump to ingredients</a>
     <!-- MAIN CONTENT HERE -->
      <figure>
       <img src="/images/Old-fashioned-swiss-potato-sausage-soup.png" 

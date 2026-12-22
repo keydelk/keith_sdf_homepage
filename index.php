@@ -1,31 +1,17 @@
 <!DOCTYPE html>
 <html lang="en-US">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keith's Homepage</title>
-    <meta name="keywords" content="blog, web dev, unix, netbsd, SDF">
-    <meta name="description" content="Home of Keith's Blog and other stuff">
-    <meta name="author" content="Keith Keydel">
-    <link rel="stylesheet" href="/css/simple.css">
-    <link rel="stylesheet" href="/css/customizations.css">
-    <link rel="stylesheet" href="/fa/css/all.min.css">
-    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-    <link rel="shortcut icon" href="/favicon/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-title" content="Keith's SDF">
-    <link rel="manifest" href="/favicon/site.webmanifest">
-    <link rel="author" href="/humans.txt">
-  </head>
-  <body>
-    <header>
-      <?php include "nav.php" ?>
+    <?php
+    //Document variables
+    $title = "Happy Holidays";
+    $date_updated = date("Y-m-d", getlastmod());
+    include "christmas-header.php";
+    ?>
 
-      <h1>Keith's Homepage</h1>
-    </header>
-
-      <main id="main">
+    <!-- Main Content Here -->
+    <p>
+        I hope you are all having a wonderful holiday season! I've done a little
+        decorating for my website. I hope you enjoy.
+    </p>
 	<p>
 	  Inspired by <a href="https://htmlforpeople.com/">HTML for People</a>,
 	  this site is my little home on the internet. It will contain pages for
